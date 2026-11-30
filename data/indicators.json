@@ -1,64 +1,64 @@
 {
   "updated_at": "2026-11-30",
-  "updated_kst": "2026-11-30 18:36 KST",
+  "updated_kst": "2026-12-01 08:15 KST",
   "snapshot": {
     "nasdaq": 24129.5,
-    "sp500": 7182.78,
-    "djia": 50774.94,
-    "vix": 26.8,
-    "ten_yr": 4.85,
+    "sp500": 7297.49,
+    "djia": 50823.73,
+    "vix": 23.81,
+    "ten_yr": 4.94,
     "fed_rate": 3.88,
-    "hy_spread": 3.77,
-    "ig_spread": 0.99,
+    "hy_spread": 3.68,
+    "ig_spread": 0.97,
     "ted_spread": 0.09,
-    "yield_curve": 0.24,
+    "yield_curve": 0.25,
     "fear_greed": {
-      "value": 25,
-      "classification": "extreme fear",
+      "value": 29,
+      "classification": "fear",
       "source": "cnn",
       "components": {
-        "모멘텀": 21.6,
-        "주식강도": 27.8,
-        "변동성폭": 40.5,
+        "모멘텀": 30.5,
+        "주식강도": 32.5,
+        "변동성폭": 53.9,
         "풋콜비율": 69.6,
-        "정크본드": 35.7,
-        "변동성단기": 55.5,
-        "안전자산": 7.4
+        "정크본드": 40.7,
+        "변동성단기": 70.5,
+        "안전자산": 9.3
       }
     },
-    "usdkrw": 1342.41,
-    "t10y_change_3m": 0.06,
-    "t10y_change_1m": -0.06,
+    "usdkrw": 1343.12,
+    "t10y_change_3m": 0.15,
+    "t10y_change_1m": 0.03,
     "fedfunds_change_3m": null,
-    "real_rate": 2.55,
-    "erp": -0.3,
+    "real_rate": 2.64,
+    "erp": -0.39,
     "put_call": null,
     "jobless_claims": 189000.0,
     "fed_assets": 6732044.0
   },
   "technicals": {
-    "rsi_sp500": 43.95,
+    "rsi_sp500": 47.36,
     "rsi_nasdaq": 46.71,
-    "ma200_sp500": -2.31,
-    "ma50_sp500": -5.52,
+    "ma200_sp500": -0.77,
+    "ma50_sp500": -3.93,
     "ma200_nasdaq": -4.15,
-    "vix_ma20": 23.6015,
-    "vix_vs_ma20": 13.55,
-    "vix_slope": 13.05,
-    "hy_ma20": 3.4635,
-    "hy_vs_ma20": 8.85,
-    "hy_slope": 3.574,
+    "vix_ma20": 23.821,
+    "vix_vs_ma20": -0.05,
+    "vix_slope": 9.779,
+    "hy_ma20": 3.4755,
+    "hy_vs_ma20": 5.88,
+    "hy_slope": 3.345,
     "fg_ma10": 12.1,
     "fg_vs_ma10": 57.02,
     "fg_slope": 7.08
   },
-  "risk_score": 33,
-  "risk_label": "주의 — 일부 지표 이상",
+  "risk_score": 26,
+  "risk_label": "안전 — 리스크 낮음",
   "buy_score": 0,
   "buy_signals": [],
-  "trade_signal": "주의 관찰",
-  "trade_color": "amber",
-  "trade_desc": "불확실 구간 — 지표 추이 모니터링",
+  "trade_signal": "중립",
+  "trade_color": "blue",
+  "trade_desc": "시장 안정 — 급락 매수 기회 아님",
   "sell_score": 0,
   "sell_signals": [],
   "sell_signal": "홀딩",
@@ -469,10 +469,6 @@
     ],
     "sp500": [
       {
-        "date": "2026-10-08",
-        "value": 7765.36
-      },
-      {
         "date": "2026-10-09",
         "value": 7811.54
       },
@@ -607,13 +603,13 @@
       {
         "date": "2026-11-25",
         "value": 7182.78
+      },
+      {
+        "date": "2026-11-27",
+        "value": 7297.49
       }
     ],
     "djia": [
-      {
-        "date": "2026-10-09",
-        "value": 51654.95
-      },
       {
         "date": "2026-10-12",
         "value": 51850.55
@@ -749,6 +745,10 @@
       {
         "date": "2026-11-27",
         "value": 50774.94
+      },
+      {
+        "date": "2026-11-30",
+        "value": 50823.73
       }
     ],
     "vix": [
@@ -871,6 +871,10 @@
       {
         "date": "2026-11-26",
         "value": 26.8
+      },
+      {
+        "date": "2026-11-27",
+        "value": 23.81
       }
     ],
     "tnx": [
@@ -985,6 +989,10 @@
       {
         "date": "2026-11-25",
         "value": 4.85
+      },
+      {
+        "date": "2026-11-27",
+        "value": 4.94
       }
     ],
     "hy_spread": [
@@ -1107,6 +1115,10 @@
       {
         "date": "2026-11-26",
         "value": 3.77
+      },
+      {
+        "date": "2026-11-27",
+        "value": 3.68
       }
     ],
     "ig_spread": [
@@ -1229,122 +1241,13 @@
       {
         "date": "2026-11-26",
         "value": 0.99
+      },
+      {
+        "date": "2026-11-27",
+        "value": 0.97
       }
     ],
-    "yield_curve": [
-      {
-        "date": "2026-10-16",
-        "value": 0.35
-      },
-      {
-        "date": "2026-10-19",
-        "value": 0.38
-      },
-      {
-        "date": "2026-10-20",
-        "value": 0.33
-      },
-      {
-        "date": "2026-10-21",
-        "value": 0.32
-      },
-      {
-        "date": "2026-10-22",
-        "value": 0.31
-      },
-      {
-        "date": "2026-10-23",
-        "value": 0.31
-      },
-      {
-        "date": "2026-10-26",
-        "value": 0.32
-      },
-      {
-        "date": "2026-10-27",
-        "value": 0.29
-      },
-      {
-        "date": "2026-10-28",
-        "value": 0.38
-      },
-      {
-        "date": "2026-10-29",
-        "value": 0.37
-      },
-      {
-        "date": "2026-10-30",
-        "value": 0.38
-      },
-      {
-        "date": "2026-11-02",
-        "value": 0.32
-      },
-      {
-        "date": "2026-11-03",
-        "value": 0.34
-      },
-      {
-        "date": "2026-11-04",
-        "value": 0.32
-      },
-      {
-        "date": "2026-11-05",
-        "value": 0.38
-      },
-      {
-        "date": "2026-11-06",
-        "value": 0.35
-      },
-      {
-        "date": "2026-11-09",
-        "value": 0.32
-      },
-      {
-        "date": "2026-11-10",
-        "value": 0.25
-      },
-      {
-        "date": "2026-11-12",
-        "value": 0.24
-      },
-      {
-        "date": "2026-11-13",
-        "value": 0.27
-      },
-      {
-        "date": "2026-11-16",
-        "value": 0.29
-      },
-      {
-        "date": "2026-11-17",
-        "value": 0.3
-      },
-      {
-        "date": "2026-11-18",
-        "value": 0.27
-      },
-      {
-        "date": "2026-11-19",
-        "value": 0.28
-      },
-      {
-        "date": "2026-11-20",
-        "value": 0.29
-      },
-      {
-        "date": "2026-11-23",
-        "value": 0.29
-      },
-      {
-        "date": "2026-11-24",
-        "value": 0.28
-      },
-      {
-        "date": "2026-11-25",
-        "value": 0.24
-      }
-    ],
+    "yield_curve": [],
     "fear_greed": [
       {
         "date": "2026-09-30",
@@ -1558,17 +1461,17 @@
       },
       {
         "date": "2026-11-27",
-        "value": 25,
+        "value": 29,
         "classification": ""
       },
       {
         "date": "2026-11-30",
-        "value": 25,
+        "value": 29,
         "classification": ""
       },
       {
         "date": "2026-11-30",
-        "value": 25,
+        "value": 29,
         "classification": ""
       }
     ]

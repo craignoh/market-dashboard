@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06",
-  "updated_kst": "2026-12-07 08:49 KST",
+  "updated_at": "2026-12-07",
+  "updated_kst": "2026-12-07 18:36 KST",
   "snapshot": {
     "nasdaq": 24186.78,
     "sp500": 7405.98,
@@ -28,7 +28,7 @@
     },
     "usdkrw": 1343.12,
     "t10y_change_3m": 0.28,
-    "t10y_change_1m": 0.22,
+    "t10y_change_1m": 0.2,
     "fedfunds_change_3m": null,
     "real_rate": 2.78,
     "erp": -0.53,
@@ -48,14 +48,19 @@
     "hy_ma20": 3.4975,
     "hy_vs_ma20": -0.5,
     "hy_slope": 0.982,
-    "fg_ma10": 11.2,
-    "fg_vs_ma10": -28.57,
-    "fg_slope": -7.438
+    "fg_ma10": 10.6,
+    "fg_vs_ma10": -43.4,
+    "fg_slope": -13.115
   },
   "risk_score": 19,
   "risk_label": "안전 — 리스크 낮음",
-  "buy_score": 0,
-  "buy_signals": [],
+  "buy_score": 10,
+  "buy_signals": [
+    {
+      "label": "Fear&Greed 10일 이평 10.6 — 공포 추세 (역발상 구간)",
+      "strength": "medium"
+    }
+  ],
   "trade_signal": "중립",
   "trade_color": "blue",
   "trade_desc": "시장 안정 — 급락 매수 기회 아님",
@@ -235,10 +240,10 @@
       "vs_ma200": null,
       "ma20_slope": 0.41,
       "bb_pos": 86.6,
-      "vs_high52": -5.21,
+      "vs_high52": -4.6,
       "vs_low52": 13.15,
       "vol_ratio": 81.6,
-      "high52": 46.85,
+      "high52": 46.55,
       "low52": 39.25,
       "ma200": null,
       "buy_score": 0,
@@ -763,10 +768,6 @@
     ],
     "vix": [
       {
-        "date": "2026-10-22",
-        "value": 19.03
-      },
-      {
         "date": "2026-10-23",
         "value": 19.45
       },
@@ -889,10 +890,6 @@
     ],
     "tnx": [
       {
-        "date": "2026-10-22",
-        "value": 4.96
-      },
-      {
         "date": "2026-10-23",
         "value": 5.0
       },
@@ -1006,10 +1003,6 @@
       }
     ],
     "hy_spread": [
-      {
-        "date": "2026-10-22",
-        "value": 3.4
-      },
       {
         "date": "2026-10-23",
         "value": 3.38
@@ -1133,10 +1126,6 @@
     ],
     "ig_spread": [
       {
-        "date": "2026-10-22",
-        "value": 0.89
-      },
-      {
         "date": "2026-10-23",
         "value": 0.91
       },
@@ -1259,10 +1248,6 @@
     ],
     "yield_curve": [
       {
-        "date": "2026-10-22",
-        "value": 0.31
-      },
-      {
         "date": "2026-10-23",
         "value": 0.31
       },
@@ -1376,11 +1361,6 @@
       }
     ],
     "fear_greed": [
-      {
-        "date": "2026-10-06",
-        "value": 47,
-        "classification": ""
-      },
       {
         "date": "2026-10-07",
         "value": 45,
@@ -1597,7 +1577,12 @@
         "classification": ""
       },
       {
-        "date": "2026-12-04",
+        "date": "2026-12-07",
+        "value": 40,
+        "classification": ""
+      },
+      {
+        "date": "2026-12-07",
         "value": 40,
         "classification": ""
       }

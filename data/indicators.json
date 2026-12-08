@@ -1,6 +1,6 @@
 {
   "updated_at": "2026-12-08",
-  "updated_kst": "2026-12-08 13:47 KST",
+  "updated_kst": "2026-12-08 14:58 KST",
   "snapshot": {
     "nasdaq": 23826.04,
     "sp500": 7222.54,
@@ -1352,11 +1352,6 @@
     ],
     "fear_greed": [
       {
-        "date": "2026-10-07",
-        "value": 45,
-        "classification": ""
-      },
-      {
         "date": "2026-10-08",
         "value": 39,
         "classification": ""
@@ -1572,7 +1567,12 @@
         "classification": ""
       },
       {
-        "date": "2026-12-07",
+        "date": "2026-12-08",
+        "value": 32,
+        "classification": ""
+      },
+      {
+        "date": "2026-12-08",
         "value": 32,
         "classification": ""
       }

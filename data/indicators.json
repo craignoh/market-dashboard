@@ -1,8 +1,8 @@
 {
   "updated_at": "2026-12-09",
-  "updated_kst": "2026-12-09 12:08 KST",
+  "updated_kst": "2026-12-09 21:29 KST",
   "snapshot": {
-    "nasdaq": 23826.04,
+    "nasdaq": 24026.1,
     "sp500": 7222.54,
     "djia": 50738.8,
     "vix": 23.26,
@@ -38,10 +38,10 @@
   },
   "technicals": {
     "rsi_sp500": 42.54,
-    "rsi_nasdaq": 44.68,
+    "rsi_nasdaq": 47.66,
     "ma200_sp500": -1.99,
     "ma50_sp500": -4.34,
-    "ma200_nasdaq": -5.55,
+    "ma200_nasdaq": -4.78,
     "vix_ma20": 23.3285,
     "vix_vs_ma20": -0.29,
     "vix_slope": -2.201,
@@ -170,7 +170,7 @@
       "bb_pos": 55.4,
       "vs_high52": -10.51,
       "vs_low52": 18.65,
-      "vol_ratio": 66.3,
+      "vol_ratio": 66.2,
       "high52": 70.02,
       "low52": 52.81,
       "ma200": null,
@@ -191,7 +191,7 @@
       "bb_pos": 37.9,
       "vs_high52": -4.78,
       "vs_low52": 10.81,
-      "vol_ratio": 92.4,
+      "vol_ratio": 92.3,
       "high52": 59.2,
       "low52": 50.87,
       "ma200": null,
@@ -233,7 +233,7 @@
       "bb_pos": 48.0,
       "vs_high52": -5.71,
       "vs_low52": 11.39,
-      "vol_ratio": 122.7,
+      "vol_ratio": 122.6,
       "high52": 46.37,
       "low52": 39.25,
       "ma200": null,
@@ -296,7 +296,7 @@
       "bb_pos": 44.7,
       "vs_high52": -8.08,
       "vs_low52": 4.24,
-      "vol_ratio": 63.1,
+      "vol_ratio": 63.0,
       "high52": 87.45,
       "low52": 77.11,
       "ma200": null,
@@ -330,10 +330,6 @@
   ],
   "history": {
     "nasdaq": [
-      {
-        "date": "2026-10-19",
-        "value": 26430.89
-      },
       {
         "date": "2026-10-20",
         "value": 26424.82
@@ -469,6 +465,10 @@
       {
         "date": "2026-12-07",
         "value": 23826.04
+      },
+      {
+        "date": "2026-12-08",
+        "value": 24026.1
       }
     ],
     "sp500": [
@@ -1371,11 +1371,6 @@
     ],
     "fear_greed": [
       {
-        "date": "2026-10-08",
-        "value": 39,
-        "classification": ""
-      },
-      {
         "date": "2026-10-09",
         "value": 44,
         "classification": ""
@@ -1591,7 +1586,12 @@
         "classification": ""
       },
       {
-        "date": "2026-12-08",
+        "date": "2026-12-09",
+        "value": 31,
+        "classification": ""
+      },
+      {
+        "date": "2026-12-09",
         "value": 31,
         "classification": ""
       }

@@ -1,8 +1,8 @@
 {
   "updated_at": "2026-12-11",
-  "updated_kst": "2026-12-11 12:10 KST",
+  "updated_kst": "2026-12-11 15:32 KST",
   "snapshot": {
-    "nasdaq": 24063.38,
+    "nasdaq": 23334.34,
     "sp500": 7258.07,
     "djia": 49148.59,
     "vix": 20.73,
@@ -38,10 +38,10 @@
   },
   "technicals": {
     "rsi_sp500": 47.36,
-    "rsi_nasdaq": 47.13,
+    "rsi_nasdaq": 45.85,
     "ma200_sp500": -1.56,
     "ma50_sp500": -3.66,
-    "ma200_nasdaq": -4.66,
+    "ma200_nasdaq": -7.55,
     "vix_ma20": 23.609,
     "vix_vs_ma20": -12.19,
     "vix_slope": -0.994,
@@ -340,10 +340,6 @@
   "history": {
     "nasdaq": [
       {
-        "date": "2026-10-21",
-        "value": 26702.86
-      },
-      {
         "date": "2026-10-22",
         "value": 26008.86
       },
@@ -478,6 +474,10 @@
       {
         "date": "2026-12-09",
         "value": 24063.38
+      },
+      {
+        "date": "2026-12-10",
+        "value": 23334.34
       }
     ],
     "sp500": [
@@ -1400,11 +1400,6 @@
     ],
     "fear_greed": [
       {
-        "date": "2026-10-12",
-        "value": 45,
-        "classification": ""
-      },
-      {
         "date": "2026-10-13",
         "value": 46,
         "classification": ""
@@ -1620,7 +1615,12 @@
         "classification": ""
       },
       {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
+        "value": 24,
+        "classification": ""
+      },
+      {
+        "date": "2026-12-11",
         "value": 24,
         "classification": ""
       }

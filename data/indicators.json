@@ -1,17 +1,17 @@
 {
   "updated_at": "2026-12-16",
-  "updated_kst": "2026-12-17 04:52 KST",
+  "updated_kst": "2026-12-17 06:40 KST",
   "snapshot": {
     "nasdaq": 23106.43,
     "sp500": 6893.46,
     "djia": 47713.51,
     "vix": 25.4,
-    "ten_yr": 4.86,
+    "ten_yr": 4.84,
     "fed_rate": 3.88,
     "hy_spread": 3.91,
     "ig_spread": 1.03,
     "ted_spread": 0.09,
-    "yield_curve": 0.14,
+    "yield_curve": 0.17,
     "fear_greed": {
       "value": 23,
       "classification": "extreme fear",
@@ -23,15 +23,15 @@
         "풋콜비율": 69.6,
         "정크본드": 2.2,
         "변동성단기": 65.2,
-        "안전자산": 0.0
+        "안전자산": 5.0
       }
     },
     "usdkrw": 1325.28,
-    "t10y_change_3m": -0.08,
-    "t10y_change_1m": -0.26,
+    "t10y_change_3m": -0.1,
+    "t10y_change_1m": -0.28,
     "fedfunds_change_3m": null,
-    "real_rate": 2.56,
-    "erp": -0.31,
+    "real_rate": 2.54,
+    "erp": -0.29,
     "put_call": null,
     "jobless_claims": 193000.0,
     "fed_assets": 6743107.0
@@ -1030,6 +1030,10 @@
       {
         "date": "2026-12-14",
         "value": 4.86
+      },
+      {
+        "date": "2026-12-15",
+        "value": 4.84
       }
     ],
     "hy_spread": [
@@ -1408,6 +1412,10 @@
       {
         "date": "2026-12-14",
         "value": 0.14
+      },
+      {
+        "date": "2026-12-15",
+        "value": 0.17
       }
     ],
     "fear_greed": [

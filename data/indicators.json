@@ -1,28 +1,28 @@
 {
   "updated_at": "2026-12-17",
-  "updated_kst": "2026-12-17 15:59 KST",
+  "updated_kst": "2026-12-18 01:24 KST",
   "snapshot": {
     "nasdaq": 23448.5,
     "sp500": 6974.08,
     "djia": 47916.42,
-    "vix": 25.4,
+    "vix": 23.77,
     "ten_yr": 4.84,
     "fed_rate": 3.88,
-    "hy_spread": 3.91,
+    "hy_spread": 3.89,
     "ig_spread": 1.03,
     "ted_spread": 0.09,
     "yield_curve": 0.17,
     "fear_greed": {
-      "value": 23,
-      "classification": "extreme fear",
+      "value": 31,
+      "classification": "fear",
       "source": "cnn",
       "components": {
         "모멘텀": 7.9,
         "주식강도": 20.8,
-        "변동성폭": 46.8,
+        "변동성폭": 54.1,
         "풋콜비율": 69.6,
-        "정크본드": 2.2,
-        "변동성단기": 65.2,
+        "정크본드": 3.7,
+        "변동성단기": 72.6,
         "안전자산": 5.0
       }
     },
@@ -33,7 +33,7 @@
     "real_rate": 2.54,
     "erp": -0.29,
     "put_call": null,
-    "jobless_claims": 193000.0,
+    "jobless_claims": 181000.0,
     "fed_assets": 6743107.0
   },
   "technicals": {
@@ -42,36 +42,32 @@
     "ma200_sp500": -5.44,
     "ma50_sp500": -6.52,
     "ma200_nasdaq": -7.15,
-    "vix_ma20": 24.265,
-    "vix_vs_ma20": 4.68,
-    "vix_slope": 3.489,
-    "hy_ma20": 3.657,
-    "hy_vs_ma20": 6.92,
-    "hy_slope": 3.495,
+    "vix_ma20": 24.2255,
+    "vix_vs_ma20": -1.88,
+    "vix_slope": 2.611,
+    "hy_ma20": 3.678,
+    "hy_vs_ma20": 5.76,
+    "hy_slope": 3.576,
     "fg_ma10": 6.1,
     "fg_vs_ma10": 31.15,
     "fg_slope": -14.085
   },
-  "risk_score": 33,
-  "risk_label": "주의 — 일부 지표 이상",
-  "buy_score": 30,
+  "risk_score": 26,
+  "risk_label": "안전 — 리스크 낮음",
+  "buy_score": 18,
   "buy_signals": [
     {
       "label": "S&P500 RSI 38.81 — 약한 과매도",
       "strength": "weak"
     },
     {
-      "label": "Fear&Greed 23 — Extreme Fear 구간",
-      "strength": "medium"
-    },
-    {
       "label": "Fear&Greed 10일 이평 6.1 — 공포 추세 (역발상 구간)",
       "strength": "medium"
     }
   ],
-  "trade_signal": "주의 관찰",
-  "trade_color": "amber",
-  "trade_desc": "불확실 구간 — 지표 추이 모니터링",
+  "trade_signal": "중립",
+  "trade_color": "blue",
+  "trade_desc": "시장 안정 — 급락 매수 기회 아님",
   "sell_score": 0,
   "sell_signals": [],
   "sell_signal": "홀딩",
@@ -905,6 +901,10 @@
       {
         "date": "2026-12-15",
         "value": 25.4
+      },
+      {
+        "date": "2026-12-16",
+        "value": 23.77
       }
     ],
     "tnx": [
@@ -1157,6 +1157,10 @@
       {
         "date": "2026-12-15",
         "value": 3.91
+      },
+      {
+        "date": "2026-12-16",
+        "value": 3.89
       }
     ],
     "ig_spread": [
@@ -1286,6 +1290,10 @@
       },
       {
         "date": "2026-12-15",
+        "value": 1.03
+      },
+      {
+        "date": "2026-12-16",
         "value": 1.03
       }
     ],
@@ -1624,17 +1632,17 @@
       },
       {
         "date": "2026-12-16",
-        "value": 23,
+        "value": 28,
         "classification": ""
       },
       {
         "date": "2026-12-17",
-        "value": 23,
+        "value": 31,
         "classification": ""
       },
       {
         "date": "2026-12-17",
-        "value": 23,
+        "value": 31,
         "classification": ""
       }
     ]

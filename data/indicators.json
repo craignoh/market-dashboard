@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18",
-  "updated_kst": "2026-12-19 06:30 KST",
+  "updated_at": "2026-12-19",
+  "updated_kst": "2026-12-19 15:01 KST",
   "snapshot": {
-    "nasdaq": 24420.18,
+    "nasdaq": 24888.18,
     "sp500": 7196.6,
-    "djia": 48973.79,
+    "djia": 49574.63,
     "vix": 20.38,
     "ten_yr": 4.99,
     "fed_rate": 3.88,
@@ -28,7 +28,7 @@
     },
     "usdkrw": 1325.28,
     "t10y_change_3m": 0.03,
-    "t10y_change_1m": -0.08,
+    "t10y_change_1m": -0.05,
     "fedfunds_change_3m": null,
     "real_rate": 2.69,
     "erp": -0.44,
@@ -38,19 +38,19 @@
   },
   "technicals": {
     "rsi_sp500": 45.15,
-    "rsi_nasdaq": 53.01,
+    "rsi_nasdaq": 54.13,
     "ma200_sp500": -2.45,
     "ma50_sp500": -3.38,
-    "ma200_nasdaq": -3.33,
+    "ma200_nasdaq": -1.52,
     "vix_ma20": 23.8225,
     "vix_vs_ma20": -14.45,
     "vix_slope": -0.68,
     "hy_ma20": 3.6875,
     "hy_vs_ma20": 0.61,
     "hy_slope": 3.032,
-    "fg_ma10": 6.4,
-    "fg_vs_ma10": 56.25,
-    "fg_slope": -1.538
+    "fg_ma10": 7.1,
+    "fg_vs_ma10": 69.01,
+    "fg_slope": 9.231
   },
   "risk_score": 19,
   "risk_label": "안전 — 리스크 낮음",
@@ -67,154 +67,156 @@
   "watchlist": [
     {
       "ticker": "SOXL",
-      "price": 45.1,
-      "chg1d": 25.42,
-      "rsi": 56.69,
-      "vs_ma50": -31.24,
+      "price": 45.27,
+      "chg1d": 0.38,
+      "rsi": 54.65,
+      "vs_ma50": -28.87,
       "vs_ma200": null,
-      "ma20_slope": -11.39,
-      "bb_pos": 85.1,
-      "vs_high52": -85.01,
-      "vs_low52": 49.64,
-      "vol_ratio": 97.9,
+      "ma20_slope": -7.89,
+      "bb_pos": 85.8,
+      "vs_high52": -84.95,
+      "vs_low52": 50.2,
+      "vol_ratio": 72.7,
       "high52": 300.77,
       "low52": 30.14,
       "ma200": null,
       "buy_score": 10,
       "sell_score": 15,
       "buy_signals": [
-        "52주 고점 대비 -85.01%"
+        "52주 고점 대비 -84.95%"
       ],
       "sell_signals": [
-        "볼린저 상단 (85.1%) — 조정 후보"
+        "볼린저 상단 (85.8%) — 조정 후보"
       ],
       "name": "반도체 3x 레버리지"
     },
     {
       "ticker": "TQQQ",
-      "price": 51.51,
-      "chg1d": 13.33,
-      "rsi": 54.02,
-      "vs_ma50": -11.71,
+      "price": 53.88,
+      "chg1d": 4.6,
+      "rsi": 55.17,
+      "vs_ma50": -6.8,
       "vs_ma200": null,
-      "ma20_slope": -4.49,
-      "bb_pos": 77.4,
-      "vs_high52": -40.94,
-      "vs_low52": 25.02,
-      "vol_ratio": 69.4,
+      "ma20_slope": -2.63,
+      "bb_pos": 90.3,
+      "vs_high52": -38.23,
+      "vs_low52": 30.78,
+      "vol_ratio": 70.1,
       "high52": 87.22,
       "low52": 41.2,
       "ma200": null,
       "buy_score": 10,
-      "sell_score": 0,
+      "sell_score": 15,
       "buy_signals": [
-        "52주 고점 대비 -40.94%"
+        "52주 고점 대비 -38.23%"
       ],
-      "sell_signals": [],
+      "sell_signals": [
+        "볼린저 상단 (90.3%) — 조정 후보"
+      ],
       "name": "나스닥 3x 레버리지"
     },
     {
       "ticker": "XLK",
-      "price": 165.48,
-      "chg1d": 5.71,
-      "rsi": 55.39,
-      "vs_ma50": -3.76,
+      "price": 168.27,
+      "chg1d": 1.69,
+      "rsi": 56.35,
+      "vs_ma50": -1.8,
       "vs_ma200": null,
-      "ma20_slope": -1.63,
-      "bb_pos": 84.5,
-      "vs_high52": -18.08,
-      "vs_low52": 11.05,
-      "vol_ratio": 99.3,
+      "ma20_slope": -0.85,
+      "bb_pos": 93.5,
+      "vs_high52": -16.7,
+      "vs_low52": 12.93,
+      "vol_ratio": 94.0,
       "high52": 202,
       "low52": 149.01,
       "ma200": null,
       "buy_score": 0,
-      "sell_score": 0,
+      "sell_score": 15,
       "buy_signals": [],
-      "sell_signals": [],
+      "sell_signals": [
+        "볼린저 상단 (93.5%) — 조정 후보"
+      ],
       "name": "기술 섹터"
     },
     {
       "ticker": "XLV",
-      "price": 177.8,
-      "chg1d": 0.83,
-      "rsi": 35.48,
-      "vs_ma50": -1.88,
+      "price": 178.04,
+      "chg1d": 0.13,
+      "rsi": 37.7,
+      "vs_ma50": -1.85,
       "vs_ma200": null,
-      "ma20_slope": -1.17,
-      "bb_pos": 23.4,
-      "vs_high52": -6.25,
-      "vs_low52": 22.54,
-      "vol_ratio": 88.5,
+      "ma20_slope": -0.93,
+      "bb_pos": 24.8,
+      "vs_high52": -6.13,
+      "vs_low52": 22.7,
+      "vol_ratio": 117.0,
       "high52": 189.66,
       "low52": 145.1,
       "ma200": null,
       "buy_score": 8,
       "sell_score": 0,
       "buy_signals": [
-        "RSI 35.48 — 약한 과매도"
+        "RSI 37.7 — 약한 과매도"
       ],
       "sell_signals": [],
       "name": "헬스케어/바이오"
     },
     {
       "ticker": "XLE",
-      "price": 58.69,
-      "chg1d": 2.62,
-      "rsi": 36.7,
-      "vs_ma50": -8.2,
+      "price": 60.05,
+      "chg1d": 2.32,
+      "rsi": 40.97,
+      "vs_ma50": -5.91,
       "vs_ma200": null,
-      "ma20_slope": -2.23,
-      "bb_pos": 21.8,
-      "vs_high52": -16.18,
-      "vs_low52": 11.13,
-      "vol_ratio": 93.4,
+      "ma20_slope": -1.85,
+      "bb_pos": 39.5,
+      "vs_high52": -14.24,
+      "vs_low52": 13.71,
+      "vol_ratio": 162.8,
       "high52": 70.02,
       "low52": 52.81,
       "ma200": null,
-      "buy_score": 8,
+      "buy_score": 0,
       "sell_score": 0,
-      "buy_signals": [
-        "RSI 36.7 — 약한 과매도"
-      ],
+      "buy_signals": [],
       "sell_signals": [],
       "name": "정유/에너지"
     },
     {
       "ticker": "XLF",
-      "price": 54.25,
-      "chg1d": 2.03,
-      "rsi": 28.51,
-      "vs_ma50": -3.42,
+      "price": 54.91,
+      "chg1d": 1.22,
+      "rsi": 36.27,
+      "vs_ma50": -2.26,
       "vs_ma200": null,
-      "ma20_slope": -1.8,
-      "bb_pos": 25.3,
-      "vs_high52": -8.36,
-      "vs_low52": 6.64,
-      "vol_ratio": 101.9,
+      "ma20_slope": -1.53,
+      "bb_pos": 38.4,
+      "vs_high52": -7.25,
+      "vs_low52": 7.94,
+      "vol_ratio": 110.5,
       "high52": 59.2,
       "low52": 50.87,
       "ma200": null,
-      "buy_score": 18,
+      "buy_score": 8,
       "sell_score": 0,
       "buy_signals": [
-        "RSI 28.51 — 과매도"
+        "RSI 36.27 — 약한 과매도"
       ],
       "sell_signals": [],
       "name": "금융 섹터"
     },
     {
       "ticker": "XLI",
-      "price": 163.64,
-      "chg1d": 2.2,
-      "rsi": 46.81,
-      "vs_ma50": -1.71,
+      "price": 165.98,
+      "chg1d": 1.43,
+      "rsi": 48.44,
+      "vs_ma50": -0.28,
       "vs_ma200": null,
-      "ma20_slope": -0.75,
-      "bb_pos": 43.6,
-      "vs_high52": -12.26,
-      "vs_low52": 4.65,
-      "vol_ratio": 96.4,
+      "ma20_slope": -0.43,
+      "bb_pos": 56.2,
+      "vs_high52": -11.01,
+      "vs_low52": 6.15,
+      "vol_ratio": 115.0,
       "high52": 186.51,
       "low52": 156.37,
       "ma200": null,
@@ -226,16 +228,16 @@
     },
     {
       "ticker": "XLU",
-      "price": 42.72,
-      "chg1d": 1.81,
-      "rsi": 40.87,
-      "vs_ma50": -0.65,
+      "price": 42.97,
+      "chg1d": 0.59,
+      "rsi": 44.74,
+      "vs_ma50": -0.16,
       "vs_ma200": null,
-      "ma20_slope": -0.96,
-      "bb_pos": 33.3,
-      "vs_high52": -7.71,
-      "vs_low52": 8.84,
-      "vol_ratio": 105.3,
+      "ma20_slope": -0.73,
+      "bb_pos": 40.7,
+      "vs_high52": -7.17,
+      "vs_low52": 9.48,
+      "vol_ratio": 98.6,
       "high52": 46.29,
       "low52": 39.25,
       "ma200": null,
@@ -247,40 +249,38 @@
     },
     {
       "ticker": "XLY",
-      "price": 115.36,
-      "chg1d": 1.79,
-      "rsi": 33.16,
-      "vs_ma50": -1.07,
+      "price": 117.67,
+      "chg1d": 2.0,
+      "rsi": 41.65,
+      "vs_ma50": 0.81,
       "vs_ma200": null,
-      "ma20_slope": -0.93,
-      "bb_pos": 33.3,
-      "vs_high52": -5.7,
-      "vs_low52": 6.07,
-      "vol_ratio": 88.7,
+      "ma20_slope": -0.64,
+      "bb_pos": 54.1,
+      "vs_high52": -3.81,
+      "vs_low52": 8.19,
+      "vol_ratio": 141.1,
       "high52": 122.33,
       "low52": 108.76,
       "ma200": null,
-      "buy_score": 8,
+      "buy_score": 0,
       "sell_score": 0,
-      "buy_signals": [
-        "RSI 33.16 — 약한 과매도"
-      ],
+      "buy_signals": [],
       "sell_signals": [],
       "name": "소비재"
     },
     {
       "ticker": "GLD",
-      "price": 339.19,
-      "chg1d": 1.22,
-      "rsi": 53.68,
-      "vs_ma50": -4.87,
+      "price": 333.99,
+      "chg1d": -1.53,
+      "rsi": 51.35,
+      "vs_ma50": -6.09,
       "vs_ma200": null,
-      "ma20_slope": -0.99,
-      "bb_pos": 57.9,
-      "vs_high52": -21.65,
-      "vs_low52": 5.05,
-      "vol_ratio": 71.7,
-      "high52": 432.93,
+      "ma20_slope": -0.8,
+      "bb_pos": 40.3,
+      "vs_high52": -22.42,
+      "vs_low52": 3.44,
+      "vol_ratio": 92.8,
+      "high52": 430.5,
       "low52": 322.87,
       "ma200": null,
       "buy_score": 0,
@@ -291,16 +291,16 @@
     },
     {
       "ticker": "TLT",
-      "price": 80.58,
-      "chg1d": -1.3,
-      "rsi": 44.89,
-      "vs_ma50": -0.14,
+      "price": 80.34,
+      "chg1d": -0.3,
+      "rsi": 41.33,
+      "vs_ma50": -0.5,
       "vs_ma200": null,
-      "ma20_slope": 0.65,
-      "bb_pos": 33.1,
-      "vs_high52": -7.86,
-      "vs_low52": 4.5,
-      "vol_ratio": 135.0,
+      "ma20_slope": 0.52,
+      "bb_pos": 25.7,
+      "vs_high52": -8.13,
+      "vs_low52": 4.19,
+      "vol_ratio": 78.8,
       "high52": 87.45,
       "low52": 77.11,
       "ma200": null,
@@ -312,16 +312,16 @@
     },
     {
       "ticker": "ARKK",
-      "price": 74.97,
-      "chg1d": 5.53,
-      "rsi": 62.75,
-      "vs_ma50": -2.28,
+      "price": 76.7,
+      "chg1d": 2.31,
+      "rsi": 62.33,
+      "vs_ma50": 0.26,
       "vs_ma200": null,
-      "ma20_slope": -0.79,
-      "bb_pos": 92.1,
-      "vs_high52": -19.2,
-      "vs_low52": 16.74,
-      "vol_ratio": 100.9,
+      "ma20_slope": 0.28,
+      "bb_pos": 99.2,
+      "vs_high52": -17.33,
+      "vs_low52": 19.43,
+      "vol_ratio": 85.5,
       "high52": 92.78,
       "low52": 64.22,
       "ma200": null,
@@ -329,17 +329,13 @@
       "sell_score": 15,
       "buy_signals": [],
       "sell_signals": [
-        "볼린저 상단 (92.1%) — 조정 후보"
+        "볼린저 상단 (99.2%) — 조정 후보"
       ],
       "name": "혁신/테크 액티브"
     }
   ],
   "history": {
     "nasdaq": [
-      {
-        "date": "2026-10-29",
-        "value": 26184.72
-      },
       {
         "date": "2026-10-30",
         "value": 25437.0
@@ -475,6 +471,10 @@
       {
         "date": "2026-12-17",
         "value": 24420.18
+      },
+      {
+        "date": "2026-12-18",
+        "value": 24888.18
       }
     ],
     "sp500": [
@@ -621,10 +621,6 @@
     ],
     "djia": [
       {
-        "date": "2026-10-29",
-        "value": 52342.56
-      },
-      {
         "date": "2026-10-30",
         "value": 51770.31
       },
@@ -759,13 +755,13 @@
       {
         "date": "2026-12-17",
         "value": 48973.79
+      },
+      {
+        "date": "2026-12-18",
+        "value": 49574.63
       }
     ],
     "vix": [
-      {
-        "date": "2026-11-03",
-        "value": 20.83
-      },
       {
         "date": "2026-11-04",
         "value": 16.61
@@ -897,10 +893,6 @@
     ],
     "tnx": [
       {
-        "date": "2026-11-03",
-        "value": 4.95
-      },
-      {
         "date": "2026-11-04",
         "value": 4.9
       },
@@ -1022,10 +1014,6 @@
       }
     ],
     "hy_spread": [
-      {
-        "date": "2026-11-03",
-        "value": 3.4
-      },
       {
         "date": "2026-11-04",
         "value": 3.32
@@ -1155,12 +1143,137 @@
         "value": 3.71
       }
     ],
-    "ig_spread": [],
-    "yield_curve": [
+    "ig_spread": [
       {
-        "date": "2026-11-03",
-        "value": 0.34
+        "date": "2026-11-04",
+        "value": 0.91
       },
+      {
+        "date": "2026-11-05",
+        "value": 0.93
+      },
+      {
+        "date": "2026-11-06",
+        "value": 0.93
+      },
+      {
+        "date": "2026-11-09",
+        "value": 0.91
+      },
+      {
+        "date": "2026-11-10",
+        "value": 0.9
+      },
+      {
+        "date": "2026-11-11",
+        "value": 0.9
+      },
+      {
+        "date": "2026-11-12",
+        "value": 0.89
+      },
+      {
+        "date": "2026-11-13",
+        "value": 0.89
+      },
+      {
+        "date": "2026-11-16",
+        "value": 0.9
+      },
+      {
+        "date": "2026-11-17",
+        "value": 0.92
+      },
+      {
+        "date": "2026-11-18",
+        "value": 0.93
+      },
+      {
+        "date": "2026-11-19",
+        "value": 0.94
+      },
+      {
+        "date": "2026-11-20",
+        "value": 0.98
+      },
+      {
+        "date": "2026-11-23",
+        "value": 0.97
+      },
+      {
+        "date": "2026-11-24",
+        "value": 0.98
+      },
+      {
+        "date": "2026-11-25",
+        "value": 0.99
+      },
+      {
+        "date": "2026-11-26",
+        "value": 0.99
+      },
+      {
+        "date": "2026-11-27",
+        "value": 0.97
+      },
+      {
+        "date": "2026-11-30",
+        "value": 0.96
+      },
+      {
+        "date": "2026-12-01",
+        "value": 0.95
+      },
+      {
+        "date": "2026-12-02",
+        "value": 0.94
+      },
+      {
+        "date": "2026-12-03",
+        "value": 0.93
+      },
+      {
+        "date": "2026-12-04",
+        "value": 0.94
+      },
+      {
+        "date": "2026-12-07",
+        "value": 0.96
+      },
+      {
+        "date": "2026-12-08",
+        "value": 0.95
+      },
+      {
+        "date": "2026-12-09",
+        "value": 0.95
+      },
+      {
+        "date": "2026-12-10",
+        "value": 0.97
+      },
+      {
+        "date": "2026-12-11",
+        "value": 0.99
+      },
+      {
+        "date": "2026-12-14",
+        "value": 1.01
+      },
+      {
+        "date": "2026-12-15",
+        "value": 1.03
+      },
+      {
+        "date": "2026-12-16",
+        "value": 1.03
+      },
+      {
+        "date": "2026-12-17",
+        "value": 0.99
+      }
+    ],
+    "yield_curve": [
       {
         "date": "2026-11-04",
         "value": 0.32

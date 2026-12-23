@@ -1,28 +1,28 @@
 {
   "updated_at": "2026-12-23",
-  "updated_kst": "2026-12-23 15:59 KST",
+  "updated_kst": "2026-12-24 02:08 KST",
   "snapshot": {
     "nasdaq": 24745.98,
     "sp500": 7318.07,
     "djia": 49781.23,
-    "vix": 17.0,
+    "vix": 17.35,
     "ten_yr": 5.02,
     "fed_rate": 3.88,
-    "hy_spread": 3.57,
-    "ig_spread": 0.96,
+    "hy_spread": 3.58,
+    "ig_spread": 0.97,
     "ted_spread": 0.09,
     "yield_curve": 0.16,
     "fear_greed": {
-      "value": 44,
-      "classification": "fear",
+      "value": 50,
+      "classification": "neutral",
       "source": "cnn",
       "components": {
         "모멘텀": 34.3,
         "주식강도": 31.0,
-        "변동성폭": 84.3,
+        "변동성폭": 82.7,
         "풋콜비율": 69.6,
-        "정크본드": 26.0,
-        "변동성단기": 95.3,
+        "정크본드": 25.2,
+        "변동성단기": 91.5,
         "안전자산": 3.3
       }
     },
@@ -42,17 +42,17 @@
     "ma200_sp500": -0.91,
     "ma50_sp500": -1.37,
     "ma200_nasdaq": -2.17,
-    "vix_ma20": 22.4165,
-    "vix_vs_ma20": -24.16,
-    "vix_slope": -7.629,
-    "hy_ma20": 3.679,
-    "hy_vs_ma20": -2.96,
-    "hy_slope": 1.266,
+    "vix_ma20": 21.966,
+    "vix_vs_ma20": -21.01,
+    "vix_slope": -9.475,
+    "hy_ma20": 3.672,
+    "hy_vs_ma20": -2.51,
+    "hy_slope": 0.41,
     "fg_ma10": 9.6,
     "fg_vs_ma10": 4.17,
     "fg_slope": 50.0
   },
-  "risk_score": 12,
+  "risk_score": 4,
   "risk_label": "안전 — 리스크 낮음",
   "buy_score": 0,
   "buy_signals": [],
@@ -881,6 +881,10 @@
       {
         "date": "2026-12-21",
         "value": 17.0
+      },
+      {
+        "date": "2026-12-22",
+        "value": 17.35
       }
     ],
     "tnx": [
@@ -1125,6 +1129,10 @@
       {
         "date": "2026-12-21",
         "value": 3.57
+      },
+      {
+        "date": "2026-12-22",
+        "value": 3.58
       }
     ],
     "ig_spread": [
@@ -1251,6 +1259,10 @@
       {
         "date": "2026-12-21",
         "value": 0.96
+      },
+      {
+        "date": "2026-12-22",
+        "value": 0.97
       }
     ],
     "yield_curve": [
@@ -1584,17 +1596,17 @@
       },
       {
         "date": "2026-12-22",
-        "value": 44,
+        "value": 49,
         "classification": ""
       },
       {
         "date": "2026-12-23",
-        "value": 44,
+        "value": 50,
         "classification": ""
       },
       {
         "date": "2026-12-23",
-        "value": 44,
+        "value": 50,
         "classification": ""
       }
     ]

@@ -1,11 +1,11 @@
 {
   "updated_at": "2026-12-24",
-  "updated_kst": "2026-12-24 16:11 KST",
+  "updated_kst": "2026-12-25 02:09 KST",
   "snapshot": {
     "nasdaq": 25028.96,
     "sp500": 7378.44,
     "djia": 50106.46,
-    "vix": 17.35,
+    "vix": 15.68,
     "ten_yr": 5.02,
     "fed_rate": 3.88,
     "hy_spread": 3.58,
@@ -13,16 +13,16 @@
     "ted_spread": 0.09,
     "yield_curve": 0.17,
     "fear_greed": {
-      "value": 49,
+      "value": 54,
       "classification": "neutral",
       "source": "cnn",
       "components": {
         "모멘텀": 38.9,
         "주식강도": 34.5,
-        "변동성폭": 82.7,
+        "변동성폭": 90.1,
         "풋콜비율": 69.6,
         "정크본드": 25.2,
-        "변동성단기": 91.5,
+        "변동성단기": 96.4,
         "안전자산": 5.0
       }
     },
@@ -42,9 +42,9 @@
     "ma200_sp500": -0.13,
     "ma50_sp500": -0.45,
     "ma200_nasdaq": -1.1,
-    "vix_ma20": 21.966,
-    "vix_vs_ma20": -21.01,
-    "vix_slope": -9.475,
+    "vix_ma20": 21.3355,
+    "vix_vs_ma20": -26.51,
+    "vix_slope": -11.93,
     "hy_ma20": 3.672,
     "hy_vs_ma20": -2.51,
     "hy_slope": 0.41,
@@ -59,8 +59,13 @@
   "trade_signal": "중립",
   "trade_color": "blue",
   "trade_desc": "시장 안정 — 급락 매수 기회 아님",
-  "sell_score": 0,
-  "sell_signals": [],
+  "sell_score": 15,
+  "sell_signals": [
+    {
+      "label": "VIX, 20일선 대비 -26.51% — 변동성 극단 억제 (방심 극점)",
+      "strength": "medium"
+    }
+  ],
   "sell_signal": "홀딩",
   "sell_color": "blue",
   "sell_desc": "과열 신호 없음 — 현 포지션 유지",
@@ -881,6 +886,10 @@
       {
         "date": "2026-12-22",
         "value": 17.35
+      },
+      {
+        "date": "2026-12-23",
+        "value": 15.68
       }
     ],
     "tnx": [
@@ -1600,17 +1609,17 @@
       },
       {
         "date": "2026-12-23",
-        "value": 49,
+        "value": 52,
         "classification": ""
       },
       {
         "date": "2026-12-24",
-        "value": 49,
+        "value": 54,
         "classification": ""
       },
       {
         "date": "2026-12-24",
-        "value": 49,
+        "value": 54,
         "classification": ""
       }
     ]

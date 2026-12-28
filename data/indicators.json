@@ -1,28 +1,28 @@
 {
   "updated_at": "2026-12-28",
-  "updated_kst": "2026-12-28 16:54 KST",
+  "updated_kst": "2026-12-29 05:43 KST",
   "snapshot": {
     "nasdaq": 25187.15,
     "sp500": 7378.44,
     "djia": 50539.15,
-    "vix": 15.68,
+    "vix": 14.82,
     "ten_yr": 5.02,
     "fed_rate": 3.88,
-    "hy_spread": 3.55,
+    "hy_spread": 3.53,
     "ig_spread": 0.96,
     "ted_spread": 0.09,
     "yield_curve": 0.17,
     "fear_greed": {
-      "value": 54,
+      "value": 52,
       "classification": "neutral",
       "source": "cnn",
       "components": {
         "모멘텀": 38.9,
         "주식강도": 34.5,
-        "변동성폭": 90.1,
+        "변동성폭": 94.0,
         "풋콜비율": 69.6,
-        "정크본드": 27.5,
-        "변동성단기": 96.4,
+        "정크본드": 29.0,
+        "변동성단기": 97.2,
         "안전자산": 5.0
       }
     },
@@ -42,12 +42,12 @@
     "ma200_sp500": -0.13,
     "ma50_sp500": -0.45,
     "ma200_nasdaq": -0.52,
-    "vix_ma20": 21.3355,
-    "vix_vs_ma20": -26.51,
-    "vix_slope": -11.93,
-    "hy_ma20": 3.661,
-    "hy_vs_ma20": -3.03,
-    "hy_slope": -0.462,
+    "vix_ma20": 20.7365,
+    "vix_vs_ma20": -28.53,
+    "vix_slope": -12.954,
+    "hy_ma20": 3.649,
+    "hy_vs_ma20": -3.26,
+    "hy_slope": -1.044,
     "fg_ma10": 13.3,
     "fg_vs_ma10": -2.26,
     "fg_slope": 38.542
@@ -59,16 +59,20 @@
   "trade_signal": "중립",
   "trade_color": "blue",
   "trade_desc": "시장 안정 — 급락 매수 기회 아님",
-  "sell_score": 15,
+  "sell_score": 25,
   "sell_signals": [
     {
-      "label": "VIX, 20일선 대비 -26.51% — 변동성 극단 억제 (방심 극점)",
+      "label": "VIX 14.82 — 낮은 변동성 구간 (조정 전 경계)",
+      "strength": "medium"
+    },
+    {
+      "label": "VIX, 20일선 대비 -28.53% — 변동성 극단 억제 (방심 극점)",
       "strength": "medium"
     }
   ],
-  "sell_signal": "홀딩",
-  "sell_color": "blue",
-  "sell_desc": "과열 신호 없음 — 현 포지션 유지",
+  "sell_signal": "주의 관찰",
+  "sell_color": "amber",
+  "sell_desc": "일부 과열 조짐 — 추가 매수보다 보유 관리 집중",
   "watchlist": [
     {
       "ticker": "SOXL",
@@ -876,6 +880,10 @@
       {
         "date": "2026-12-23",
         "value": 15.68
+      },
+      {
+        "date": "2026-12-24",
+        "value": 14.82
       }
     ],
     "tnx": [
@@ -1104,6 +1112,10 @@
       {
         "date": "2026-12-23",
         "value": 3.55
+      },
+      {
+        "date": "2026-12-24",
+        "value": 3.53
       }
     ],
     "ig_spread": [
@@ -1222,6 +1234,10 @@
       {
         "date": "2026-12-23",
         "value": 0.96
+      },
+      {
+        "date": "2026-12-24",
+        "value": 0.96
       }
     ],
     "yield_curve": [
@@ -1335,11 +1351,6 @@
       }
     ],
     "fear_greed": [
-      {
-        "date": "2026-10-26",
-        "value": 30,
-        "classification": ""
-      },
       {
         "date": "2026-10-27",
         "value": 33,
@@ -1552,12 +1563,17 @@
       },
       {
         "date": "2026-12-24",
-        "value": 54,
+        "value": 52,
         "classification": ""
       },
       {
-        "date": "2026-12-24",
-        "value": 54,
+        "date": "2026-12-28",
+        "value": 52,
+        "classification": ""
+      },
+      {
+        "date": "2026-12-28",
+        "value": 52,
         "classification": ""
       }
     ]

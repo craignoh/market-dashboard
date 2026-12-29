@@ -1,28 +1,28 @@
 {
   "updated_at": "2026-12-29",
-  "updated_kst": "2026-12-29 16:59 KST",
+  "updated_kst": "2026-12-30 02:50 KST",
   "snapshot": {
     "nasdaq": 25090.63,
-    "sp500": 7430.93,
+    "sp500": 7418.97,
     "djia": 50481.92,
-    "vix": 14.82,
+    "vix": 15.43,
     "ten_yr": 5.04,
     "fed_rate": 3.88,
-    "hy_spread": 3.53,
+    "hy_spread": 3.52,
     "ig_spread": 0.96,
     "ted_spread": 0.09,
     "yield_curve": 0.19,
     "fear_greed": {
-      "value": 52,
+      "value": 50,
       "classification": "neutral",
       "source": "cnn",
       "components": {
-        "모멘텀": 42.9,
-        "주식강도": 44.3,
-        "변동성폭": 94.0,
+        "모멘텀": 42.0,
+        "주식강도": 48.8,
+        "변동성폭": 91.3,
         "풋콜비율": 69.6,
-        "정크본드": 29.0,
-        "변동성단기": 97.2,
+        "정크본드": 29.8,
+        "변동성단기": 92.4,
         "안전자산": 8.3
       }
     },
@@ -37,17 +37,17 @@
     "fed_assets": 6758063.0
   },
   "technicals": {
-    "rsi_sp500": 56.01,
+    "rsi_sp500": 59.35,
     "rsi_nasdaq": 64.3,
-    "ma200_sp500": 0.54,
-    "ma50_sp500": 0.34,
+    "ma200_sp500": 0.32,
+    "ma50_sp500": 0.27,
     "ma200_nasdaq": -0.96,
-    "vix_ma20": 20.7365,
-    "vix_vs_ma20": -28.53,
-    "vix_slope": -12.954,
-    "hy_ma20": 3.649,
-    "hy_vs_ma20": -3.26,
-    "hy_slope": -1.044,
+    "vix_ma20": 20.32,
+    "vix_vs_ma20": -24.06,
+    "vix_slope": -11.257,
+    "hy_ma20": 3.641,
+    "hy_vs_ma20": -3.32,
+    "hy_slope": -1.114,
     "fg_ma10": 13.3,
     "fg_vs_ma10": -9.77,
     "fg_slope": 29.126
@@ -59,20 +59,11 @@
   "trade_signal": "중립",
   "trade_color": "blue",
   "trade_desc": "시장 안정 — 급락 매수 기회 아님",
-  "sell_score": 25,
-  "sell_signals": [
-    {
-      "label": "VIX 14.82 — 낮은 변동성 구간 (조정 전 경계)",
-      "strength": "medium"
-    },
-    {
-      "label": "VIX, 20일선 대비 -28.53% — 변동성 극단 억제 (방심 극점)",
-      "strength": "medium"
-    }
-  ],
-  "sell_signal": "주의 관찰",
-  "sell_color": "amber",
-  "sell_desc": "일부 과열 조짐 — 추가 매수보다 보유 관리 집중",
+  "sell_score": 0,
+  "sell_signals": [],
+  "sell_signal": "홀딩",
+  "sell_color": "blue",
+  "sell_desc": "과열 신호 없음 — 현 포지션 유지",
   "watchlist": [
     {
       "ticker": "SOXL",
@@ -482,10 +473,6 @@
     ],
     "sp500": [
       {
-        "date": "2026-11-05",
-        "value": 7353.73
-      },
-      {
         "date": "2026-11-06",
         "value": 7376.86
       },
@@ -620,6 +607,10 @@
       {
         "date": "2026-12-24",
         "value": 7430.93
+      },
+      {
+        "date": "2026-12-28",
+        "value": 7418.97
       }
     ],
     "djia": [
@@ -880,6 +871,10 @@
       {
         "date": "2026-12-24",
         "value": 14.82
+      },
+      {
+        "date": "2026-12-28",
+        "value": 15.43
       }
     ],
     "tnx": [
@@ -1112,6 +1107,10 @@
       {
         "date": "2026-12-24",
         "value": 3.53
+      },
+      {
+        "date": "2026-12-28",
+        "value": 3.52
       }
     ],
     "ig_spread": [
@@ -1229,6 +1228,10 @@
       },
       {
         "date": "2026-12-24",
+        "value": 0.96
+      },
+      {
+        "date": "2026-12-28",
         "value": 0.96
       }
     ],
@@ -1559,17 +1562,17 @@
       },
       {
         "date": "2026-12-28",
-        "value": 52,
+        "value": 51,
         "classification": ""
       },
       {
         "date": "2026-12-29",
-        "value": 52,
+        "value": 50,
         "classification": ""
       },
       {
         "date": "2026-12-29",
-        "value": 52,
+        "value": 50,
         "classification": ""
       }
     ]

@@ -1,6 +1,6 @@
 {
   "updated_at": "2026-12-30",
-  "updated_kst": "2026-12-31 02:33 KST",
+  "updated_kst": "2026-12-31 05:11 KST",
   "snapshot": {
     "nasdaq": 24936.33,
     "sp500": 7393.4,
@@ -13,8 +13,8 @@
     "ted_spread": 0.09,
     "yield_curve": 0.19,
     "fear_greed": {
-      "value": 45,
-      "classification": "neutral",
+      "value": 43,
+      "classification": "fear",
       "source": "cnn",
       "components": {
         "모멘텀": 40.1,
@@ -52,7 +52,7 @@
     "fg_vs_ma10": -23.08,
     "fg_slope": 15.044
   },
-  "risk_score": 4,
+  "risk_score": 12,
   "risk_label": "안전 — 리스크 낮음",
   "buy_score": 0,
   "buy_signals": [],
@@ -1586,12 +1586,12 @@
       },
       {
         "date": "2026-12-30",
-        "value": 45,
+        "value": 43,
         "classification": ""
       },
       {
         "date": "2026-12-30",
-        "value": 45,
+        "value": 43,
         "classification": ""
       }
     ]

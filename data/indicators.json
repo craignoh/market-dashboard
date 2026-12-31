@@ -1,6 +1,6 @@
 {
   "updated_at": "2026-12-31",
-  "updated_kst": "2027-01-01 02:48 KST",
+  "updated_kst": "2027-01-01 05:30 KST",
   "snapshot": {
     "nasdaq": 24729.82,
     "sp500": 7331.44,
@@ -13,7 +13,7 @@
     "ted_spread": 0.09,
     "yield_curve": 0.22,
     "fear_greed": {
-      "value": 39,
+      "value": 41,
       "classification": "fear",
       "source": "cnn",
       "components": {
@@ -1609,12 +1609,12 @@
       },
       {
         "date": "2026-12-31",
-        "value": 39,
+        "value": 41,
         "classification": ""
       },
       {
         "date": "2026-12-31",
-        "value": 39,
+        "value": 41,
         "classification": ""
       }
     ]
